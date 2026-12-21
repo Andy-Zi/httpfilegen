@@ -329,7 +329,7 @@ requires-dist = [
     { name = "pytest-cov", marker = "extra == 'test'", specifier = ">=4.1,<6.0" },
     { name = "pyyaml", marker = "extra == 'test'", specifier = ">=6.0,<7.0" },
     { name = "pyyaml", marker = "extra == 'yaml'", specifier = ">=6.0,<7.0" },
-    { name = "rstr", specifier = ">=3.2.2,<4.0" },
+    { name = "rstr", specifier = ">=4.0.1,<4.1" },
     { name = "typer", specifier = ">=0.20.0,<1.0" },
     { name = "typer", marker = "extra == 'test'", specifier = ">=0.20.0,<1.0" },
 ]
@@ -914,11 +914,11 @@ wheels = [
 
 [[package]]
 name = "rstr"
-version = "3.2.2"
+version = "4.0.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/9f/80/d7449656d45a776b7a443ce3af4eb97c4debe416a1a80f60311c7cfd02ff/rstr-3.2.2.tar.gz", hash = "sha256:c4a564d4dfb4472d931d145c43d1cf1ad78c24592142e7755b8866179eeac012", size = 13560, upload-time = "2023-10-11T20:07:57.422Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/96/41/e4d72a53048f98de98a7202b09d22033fdf28c4d08b389db17a3a8fc90d6/rstr-4.0.1.tar.gz", hash = "sha256:49ba77e388d2974756ce568c60f71118111c12d964ed29d1f06fb3fde3dd8159", size = 14521, upload-time = "2026-12-14T22:41:30.469Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c8/8c/a0f14f2fcdd846839c478048032b2fc93293deaa936ff6751f27dcf50995/rstr-3.2.2-py3-none-any.whl", hash = "sha256:f39195d38da1748331eeec52f1276e71eb6295e7949beea91a5e9af2340d7b3b", size = 10030, upload-time = "2023-10-11T20:07:55.873Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/1f/8aa3793fd2914d07ea201f5a4c18ab24f8b7bad574e1be5b0eb4d3f3836c/rstr-4.0.1-py3-none-any.whl", hash = "sha256:2b2ef79786a6e3938f30ada2f65c6d54abcf458ba7a4304c8541b20f2a7605e4", size = 9972, upload-time = "2026-12-14T22:41:29.503Z" },
 ]
 
 [[package]]
